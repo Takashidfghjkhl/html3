@@ -1,0 +1,24 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title document
+        link(rel="stylesheet", href="../css/style.css")
+body 
+    - var games = [{title: `Red Dead Redemtion`, releasedate: `Дата выхода: 26 октября 2018`, image: `../img/redDeath.webp`},{title: `Genshin Impact`, releasedate: `Дата выхода: 28 сентября 2020`, image: `../img/gensh.webp`},{title: `NFS: NL`, releasedate: `Дата выхода: 1 октября 2015`, image: `../img/nfs.webp`},{title: `Minecraft`, releasedate: `Дата выхода: 18 ноября 2011`, image: `../img/mine.webp`},{title: `Forza Horizon 5`, releasedate: `Дата выхода: 29 апреля 2025`, image: `../img/forza.webp`},{title: `Assetto Corsa`, releasedate: `Дата выхода: 19 декабря 2014`, image: `../img/korsa.webp`},{title: `Honkai: Star Reil`, releasedate: `Дата выхода: 26 апреля 2023`, image: `../img/honkai.webp`},{title: `Grand Theft Auto V`, releasedate: `14 апреля 2015 года`, image: `../img/gta.webp`}]  
+    .container 
+        h1.title
+        p На ПК существует множество увлекательных и популярных игр, которые могут стать любимыми для многих геймеров. Первой игрой, которая часто становится любимой, является популярная многопользовательская игра в жанре "шутера" с элементами стратегии. Но не менее популярными являются игры в жанре "RPG" (ролевые игры), где игроку предоставляется уникальная возможность окунуться в фантастическую вселенную. Также не стоит забывать об играх с открытым миром, где игроку предоставляется свобода действий и исследования. В последнее время стали популярны игры-головоломки, требующие логического мышления и находчивости от игрока.
+        ul.grid
+            each game in games
+                li.grid_item 
+                    article.card
+                        a.card_image(href="")
+                            img(src=game.image) 
+                        h3.card_title
+                            a(href="")= game.title
+                        span.card_date= game.releasedate
+
+
+

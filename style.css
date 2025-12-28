@@ -1,0 +1,119 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgba(63, 63, 63, 0.774);
+    font-family: "Open Nunito Condensed", Nunito-serif;
+}
+.title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+p {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.25rem;
+}
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+ul {
+    list-style: none;
+}
+.container {
+    width: 1170px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.grid_item {
+    width: 295px;
+    margin-bottom: 25px;
+}
+
+.card {
+    height: 100%;
+    padding: 20px;
+    border: solid 1px #928a8a;
+    border-radius: 6px;
+    background-color: rgba(248, 255, 145, 0.678);
+    overflow: hidden;
+    transition: transform 0.4s ease-in-out, color 0.4s ease-in-out;
+}
+.card_image {
+    width: 100%;
+    height: 300px;
+    margin-bottom: 20px;
+    display: block;
+}
+.card_image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.card_title {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.card_title a {
+    display: inline-block;
+    color: #333;
+}
+.card_date {
+    margin-top: auto;
+    font-size: 18px;
+    color: #494949;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.card:hover .card_title a {
+    color: red;
+    transition: color 0.4s ease-in-out;
+}
+
+@media(width: 480px) {
+    .grid_item {
+        flex-basis: 50%;
+    }
+}
+@media(width: 768px) {
+    .grid_item {
+        flex-basis: 45%;
+        justify-content: center;
+    }
+}
+@media(width: 1024px) {
+    .container {
+        width: 80%;
+    }
+    .grid_item {
+        flex-basis: 30%;
+    }
+}
+@media(width: 1280px) {
+    .grid_item {
+        flex-basis: 25%;
+    }
+}
+@media(width: 1600px) {
+    .grid_item {
+        flex-basis: 23%;
+    }
+}
+
